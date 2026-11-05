@@ -1,6 +1,6 @@
 # Ground stations and their sources
 
-Every agency and commercial ground station on [groundsat.com](https://groundsat.com), with the source behind its position and antennas. Generated from the data the site loads; agency stations compiled 2026-10-22, commercial 2026-10-24. SatNOGS stations (about 600) come live from the [SatNOGS Network](https://network.satnogs.org) and aren't listed here.
+Every agency and commercial ground station on [groundsat.com](https://groundsat.com), with the source behind its position and antennas. Generated from the data the site loads; agency stations compiled 2026-11-04, commercial 2026-10-24. SatNOGS stations (about 600) come live from the [SatNOGS Network](https://network.satnogs.org) and aren't listed here.
 
 How to read it:
 - **Position level:** "site" is the station itself; "city" or "region" means the operator names only a town or region, so the marker is that place, not the antennas.
@@ -9,11 +9,13 @@ How to read it:
 
 Something wrong or missing? [Report it](../../issues/new?template=2-station.yml) with a source.
 
-## Agency stations (25)
+## Agency stations (28)
 
 | Station | Operator | Position (lat, lon) | Dish | Bands | Sources |
 |---|---|---|---|---|---|
 | Bear Lakes (RT-64) | Bear Lakes Satellite Communications Center | 55.868, 37.952 | 64 m | — | [Wikipedia: RT-64 (location table)](https://en.wikipedia.org/w/index.php?title=RT-64&oldid=1379702595) (2026-10-22) |
+| Jiamusi | China (CDSN) | 46.494, 130.771 | 66 m | S/X | [Dong, Xu, Li, Zhou: "Initial result of the Chinese Deep Space Stations' coordinates from Chinese domestic VLBI experiments", Sci China Inf Sci 60:012203 (2017), Table 5, doi:10.1007/s11432-016-0195-9](https://scis.scichina.com/en/2017/012203.pdf) (2026-11-04) |
+| Kashi (Kashgar) | China (CDSN) | 38.421, 76.715 | 35 m | S/X | [Dong, Xu, Li, Zhou: "Initial result of the Chinese Deep Space Stations' coordinates from Chinese domestic VLBI experiments", Sci China Inf Sci 60:012203 (2017), Table 5, doi:10.1007/s11432-016-0195-9](https://scis.scichina.com/en/2017/012203.pdf) (2026-11-04) |
 | Espacio Lejano (Neuquén) | CNSA with CONAE | -38.191, -70.150 | 35 m | — | [Wikipedia: Espacio Lejano Station](https://en.wikipedia.org/w/index.php?title=Espacio_Lejano_Station&oldid=1369581852) (2026-10-22) |
 | Cebreros (DSA 2) | ESA | 40.453, -4.368 | 35 m | X/K/Ka | Position: [Wikipedia: Cebreros Station](https://en.wikipedia.org/w/index.php?title=Cebreros_Station&oldid=1366423401) (2026-10-22)<br>Antenna: [ESA: Cebreros - DSA 2](https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Cebreros_-_DSA_2) (2026-10-22) |
 | Kiruna | ESA | 67.857, 20.964 | 15 m, 13 m | S/X | [ESA: Kiruna station](https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Kiruna_station) (2026-10-22) |
@@ -38,6 +40,7 @@ Something wrong or missing? [Report it](../../issues/new?template=2-station.yml)
 | Santiago | SSC | -33.148, -70.668 | 13 m | S | [NASA Directory of Station Locations (NDOSL), 2019-07-16, Tables 2 and 3, as quoted in NAIF ndosl_190716_v02](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/stations/ndosl_190716_v02.cmt) (2026-10-22) |
 | South Point, Hawaii | SSC | 19.014, -155.663 | 13.4 m | S/X | [NASA Directory of Station Locations (NDOSL), 2019-07-16, Tables 2 and 3, as quoted in NAIF ndosl_190716_v02](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/stations/ndosl_190716_v02.cmt) (2026-10-22) |
 | Fairbanks (ASF) | University of Alaska | 64.859, -147.850 | 9.1 m | S/X | [NASA Directory of Station Locations (NDOSL), 2019-07-16, Tables 2 and 3, as quoted in NAIF ndosl_190716_v02](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/stations/ndosl_190716_v02.cmt) (2026-10-22) |
+| Kunming 40 m | Yunnan Observatories (CAS) | 25.026, 102.795 | 40 m | S/X | [Hao, Wang, Yang: "VLBI observations with the Kunming 40-meter radio telescope", Res. Astron. Astrophys. 10(8):805 (2010), Tables 1 and 2](https://www.raa-journal.org/issues/all/2010/v10n8/202203/P020220325522550237473.pdf) (2026-11-04) |
 
 ## Commercial stations (200)
 
