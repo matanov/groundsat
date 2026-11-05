@@ -9,10 +9,13 @@ How to read it:
 
 Something wrong or missing? [Report it](../../issues/new?template=2-station.yml) with a source.
 
-## Agency stations (28)
+## Agency stations (31)
 
 | Station | Operator | Position (lat, lon) | Dish | Bands | Sources |
 |---|---|---|---|---|---|
+| Kashi (RSGS) | AIRCAS (CAS) | 39.505, 75.929 | 12 m | S/X/Ka | Position: [USGS Landsat International Ground Station: KHC (Kashi, AIRCAS)](https://landsat.usgs.gov/KHC) (2026-11-04)<br>Antenna: [China Remote Sensing Satellite Ground Station: J. Remote Sensing 25 (2021), doi:10.11834/jrs.20210457](https://doi.org/10.11834/jrs.20210457) (2026-11-04) |
+| Miyun (RSGS) | AIRCAS (CAS) | 40.451, 116.858 | 12 m | S/X/Ka | Position: [USGS Landsat International Ground Station: BJC (Beijing/Miyun, AIRCAS)](https://landsat.usgs.gov/BJC) (2026-11-04)<br>Antenna: [China Remote Sensing Satellite Ground Station: J. Remote Sensing 25 (2021), doi:10.11834/jrs.20210457](https://doi.org/10.11834/jrs.20210457) (2026-11-04) |
+| Sanya (RSGS) | AIRCAS (CAS) | 18.312, 109.310 | 12 m | S/X | Position: [USGS Landsat International Ground Station: SNC (Sanya, AIRCAS)](https://landsat.usgs.gov/SNC) (2026-11-04)<br>Antenna: [CAS Large Research Infrastructures (LSSF): 12-antenna of Sanya station (2025-06-13)](https://lssf.cas.cn/en/facilities/ese/rsgs/equipment/202506/t20250613_5073021.html) (2026-11-04) |
 | Bear Lakes (RT-64) | Bear Lakes Satellite Communications Center | 55.868, 37.952 | 64 m | — | [Wikipedia: RT-64 (location table)](https://en.wikipedia.org/w/index.php?title=RT-64&oldid=1379702595) (2026-10-22) |
 | Jiamusi | China (CDSN) | 46.494, 130.771 | 66 m | S/X | [Dong, Xu, Li, Zhou: "Initial result of the Chinese Deep Space Stations' coordinates from Chinese domestic VLBI experiments", Sci China Inf Sci 60:012203 (2017), Table 5, doi:10.1007/s11432-016-0195-9](https://scis.scichina.com/en/2017/012203.pdf) (2026-11-04) |
 | Kashi (Kashgar) | China (CDSN) | 38.421, 76.715 | 35 m | S/X | [Dong, Xu, Li, Zhou: "Initial result of the Chinese Deep Space Stations' coordinates from Chinese domestic VLBI experiments", Sci China Inf Sci 60:012203 (2017), Table 5, doi:10.1007/s11432-016-0195-9](https://scis.scichina.com/en/2017/012203.pdf) (2026-11-04) |
