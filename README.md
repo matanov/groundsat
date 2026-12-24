@@ -67,7 +67,7 @@ flowchart TB
     SN["SatNOGS<br/>transmitters and stations"]
   end
   subgraph actions["GitHub Actions"]
-    UPD["Catalogue update<br/>every 6 hours"]
+    UPD["Catalogue update<br/>about every 6 hours"]
     DEP["Build and deploy"]
   end
   subgraph cloudflare["Cloudflare"]
@@ -97,7 +97,7 @@ flowchart TB
 ```
 
 - **Your browser does the work.** The app downloads the satellite catalogue once, then computes positions (SGP4), passes and link budgets locally, the heavy part in a background Web Worker, so nothing about what you look at is sent anywhere. What you add is kept in the browser's storage.
-- **GitHub Actions keep the data fresh.** Every 6 hours a scheduled job fetches orbital elements from CelesTrak and transmitters and stations from SatNOGS, checks them and packs them into small files; a second job builds the site and deploys it. Your browser never contacts CelesTrak or SatNOGS directly.
+- **GitHub Actions keep the data fresh.** About every 6 hours a scheduled job fetches orbital elements from CelesTrak and transmitters and stations from SatNOGS, checks them and packs them into small files; a second job builds the site and deploys it. Your browser never contacts CelesTrak or SatNOGS directly.
 - **Cloudflare serves it.** The site is static files on Cloudflare's network (Workers static assets). A small Cloudflare Worker answers only the optional account requests: signing in, saving your items, and short scenario links. It runs only for those, with rate limits.
 - **D1 holds accounts.** Cloudflare's SQLite database stores, for signed-in users only, their email address, their saved items and their short links. A daily scheduled task deletes expired sessions and links.
 - **Google, only for sign-in.** "Sign in with Google" uses the standard OpenID Connect flow; Groundsat asks Google for your email address and nothing else.
@@ -113,7 +113,7 @@ No account is needed: what you add is saved in your browser. Signing in (optiona
 
 ## Data and credits
 
-Orbital elements from [CelesTrak](https://celestrak.org), refreshed every 6 hours. Transmitters and stations from [SatNOGS](https://satnogs.org) (CC BY-SA 4.0). Agency and commercial stations from their operators' published pages, cited per station: see **[every station and its sources](STATIONS.md)**. Maps: world shaded relief by Tom Patterson ([shadedrelief.com](https://www.shadedrelief.com), public domain), Blue Marble Next Generation imagery courtesy of NASA, and [Natural Earth](https://www.naturalearthdata.com) (public domain). Globe: [CesiumJS](https://cesium.com/platform/cesiumjs/).
+Orbital elements from [CelesTrak](https://celestrak.org), refreshed about every 6 hours. Transmitters and stations from [SatNOGS](https://satnogs.org) (CC BY-SA 4.0). Agency and commercial stations from their operators' published pages, cited per station: see **[every station and its sources](STATIONS.md)**. Maps: world shaded relief by Tom Patterson ([shadedrelief.com](https://www.shadedrelief.com), public domain), Blue Marble Next Generation imagery courtesy of NASA, and [Natural Earth](https://www.naturalearthdata.com) (public domain). Globe: [CesiumJS](https://cesium.com/platform/cesiumjs/).
 
 The full user guide is the [manual](https://groundsat.com/manual).
 
