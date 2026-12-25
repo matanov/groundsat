@@ -23,10 +23,10 @@ Pick from about 17,000 satellites (weather, Earth observation, CubeSats, amateur
 </p>
 
 ### Use real stations, or describe your own
-Over 600 active SatNOGS stations, 82 agency sites (ESA, NASA, NOAA, DLR, JAXA, ISRO, Canada, Russia, China…) and about 230 commercial ones (KSAT, SSC, AWS, Leaf Space, ATLAS, Viasat…), with their dishes and bands. Or save your own station and say exactly what it receives: whole bands or frequency ranges, each with its dish or antenna, LNA noise figure and line loss, or a measured G/T.
+Over 600 active SatNOGS stations, 82 agency sites (ESA, NASA, NOAA, DLR, JAXA, ISRO, Canada, Russia, China…) and about 230 commercial ones (KSAT, SSC, AWS, Leaf Space, ATLAS, Viasat…), with their dishes and bands. Or save your own station and say exactly what it receives: whole bands or frequency ranges, each with its dish or antenna, LNA noise figure and line loss, or a measured G/T, and its polarization loss.
 
 ### See the whole link budget
-Every term for a satellite and a station, now or at the next pass's peak: EIRP, path loss, gases, rain, pointing, G/T, C/N0, Eb/N0, required, margin. Each input is marked as **yours**, **listed** (published data), **assumed** (a typical value for the band) or **computed**, so you can see what's still a guess and replace it with real numbers.
+Every term for a satellite and a station, now or at the next pass's peak: EIRP, path loss, gases, rain, polarization and implementation losses, pointing, G/T, C/N0, Eb/N0, required, margin. Each input is marked as **yours**, **listed** (published data), **assumed** (a typical value for the band) or **computed**, so you can see what's still a guess and replace it with real numbers.
 
 [![METEOR-M2 3's X-band link budget over ESA Kiruna](screenshots/demo-agency.png)](https://groundsat.com/#sats=44714,44057,100914,42063,57166,33591&gs=67.85713,20.96432,402,5,,,ag:esa-kiruna;35.4259,-116.88954,1001,5,,,ag:nasa-goldstone;-25.887,27.712,1545,5,,,ag:sansa-hartebeesthoek;-35.40242,148.98127,689,5,,,ag:nasa-canberra&tx=57166:8128000000:FM,33591:2247500000:BPSK&focus=57166)
 *Demo: six satellites over ESA Kiruna, NASA Goldstone, Hartebeesthoek and Canberra, with METEOR-M2 3's X-band budget (open **Link budget** in the satellite panel).*
