@@ -109,7 +109,7 @@ The diagram is [Mermaid](https://mermaid.js.org) text in this README: edit it li
 
 ## Privacy
 
-No account is needed: what you add is saved in your browser. Signing in (optional, with Google) saves the same things to an account, so they're on every device: we keep your email address and your items, and nothing else. No ads, no analytics, no trackers; the page loads nothing from other sites. Details: [privacy](https://groundsat.com/privacy).
+No account is needed: what you add is saved in your browser. Signing in (optional, with Google) saves the same things to an account, so they're on every device: we keep your email address and your items, and nothing else. No ads, no trackers, no cookies for counting: the site only adds up how many times it's opened each day, with nothing about who; the page loads nothing from other sites. Details: [privacy](https://groundsat.com/privacy).
 
 ## Data and credits
 
