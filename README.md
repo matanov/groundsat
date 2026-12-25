@@ -6,10 +6,13 @@
 
 [![Groundsat: satellites, ground stations and passes on a 3-D globe](screenshots/hero.png)](https://groundsat.com)
 
+[![Video tour: search the catalogue, add a station, pick a pass, read its link budget](screenshots/tutorial.jpg)](https://groundsat.com/media/groundsat-tutorial.mp4)
+*A 70-second tour, captioned: find a satellite, add a ground station, pick a pass (sky plot, elevation, Doppler), read its link budget, change the speed of time, share, and the manoeuvres page (4.4 MB, no sound).*
+
 ## What you can do
 
 ### Track satellites and their passes
-Pick from about 17,000 satellites (weather, Earth observation, CubeSats, amateur radio, GNSS…), add ground stations, and see every pass over the next day on a timeline: green where the link closes with margin, amber where it's tight, grey where the satellite is only in view. A whole constellation over one station takes one link:
+Pick from about 17,000 satellites (weather, Earth observation, CubeSats, amateur radio, GNSS…), add ground stations, and see every pass over the next day on a timeline: green where the link closes with margin, amber where it's tight, grey where the satellite is only in view. Pick a pass to see where it crosses the sky (a sky plot) and its elevation and Doppler shift over time. A whole constellation over one station takes one link:
 
 [![All ICEYE satellites over KSAT Svalbard](screenshots/demo-iceye.png)](https://groundsat.com/#sats=43800,44390,46496,46497,56963,58288,58302,59100,59102,59103,60539,60546,60548,60549,62384,62389,62698,62700,62705,62707,63253,63255,63257,63258,64570,64572,64574,64578,64581,64584,66300,66301,66302,66751,66752,66753,66754,66755,67372,67373,68494,68496,68497,68500,68502,68504,68995,68996,69870,69889,69892,69893,100889,100894,100910,100914&gs=78.229,15.408,500,5,,,ag:ksat-svalbard)
 *Demo: all 56 ICEYE satellites over KSAT's Svalbard station.*
@@ -35,10 +38,10 @@ Every term for a satellite and a station, now or at the next pass's peak: EIRP, 
 Satellites often transmit in several bands. By default each station budgets every downlink it can actually receive (payload data and TT&C, which is real data and often the easiest thing to catch) and counts the best; beacons are left out, because a bare carrier closes almost anywhere. You can switch to one chosen downlink, or to *anything, beacons too*. When a satellite's passes stay grey, Groundsat says why: no downlinks listed, no station that receives its bands, only a beacon in reach, or not enough margin with the assumed values.
 
 ### Share a scenario
-One link carries what's on screen (satellites, your stations and their bands, your downlinks, the time and the camera) and each satellite's orbit as it was. The recipient can watch it with today's orbits or **replay it exactly as sent**, and save what they like. Signed in, you get short links too.
+One link carries what's on screen (satellites, your stations and their bands, your downlinks, the time and the camera, the map, which panels are open, the picked pass and the link budget) and each satellite's orbit as it was. The recipient can watch it with today's orbits or **replay it exactly as sent**, and save what they like. Signed in, you get short links too.
 
 ### See who manoeuvred
-The **[manoeuvres page](https://groundsat.com/maneuvers)** lists orbit changes found in the public orbital elements over the last 30 days: altitude raises and lowers, plane changes and shape changes, with the smallest Δv that explains each one and a confidence. Charts show how many satellites manoeuvred each day, by orbit, and which constellations moved most. Updated about every 6 hours; estimates, not operator data.
+The **[manoeuvres page](https://groundsat.com/maneuvers)** lists orbit changes found in the public orbital elements over the last 30 days: altitude raises and lowers, plane changes and shape changes, with the smallest Δv that explains each one and a confidence; a move over several days is one manoeuvre. Satellites in their final decay have their own list. Charts show how many satellites manoeuvred each day, by orbit, and which constellations moved most. Updated about every 6 hours; estimates, not operator data.
 
 ### Use it without internet
 A standalone copy runs on any computer with [Node.js](https://nodejs.org) and nothing else: no install, no internet, nothing sent anywhere.
@@ -54,7 +57,7 @@ A standalone copy runs on any computer with [Node.js](https://nodejs.org) and no
 - **Atmosphere:** ITU-R P.676 (gases), P.838 / P.839 / P.618 (rain, with the rain height from ITU's own map at your station) and sky noise, checked against the [ITU-Rpy](https://github.com/inigodelportillo/ITU-Rpy) implementation: gases within 0.04 dB, rain within 0.5 % in 95 % of 432 test cases. The rain method in the newest P.618 revision (P.618-14) is unchanged; the effect of the newest gas revision (P.676-13) isn't checked yet.
 - **Whole link budgets:** within 0.003 dB of an independent calculation from first principles for S-, X- and Ka-band cases.
 - **Coding thresholds:** DVB-S2 Es/N0 thresholds and spectral efficiencies checked line by line against ETSI EN 302 307-1, Table 13.
-- **What's estimated:** most satellites' transmit power and antenna gain aren't published anywhere, so typical values per band fill in until you enter real ones, always labelled. Not modelled yet: clouds, scintillation, ionospheric effects, Doppler, interference, satellite antenna patterns.
+- **What's estimated:** most satellites' transmit power and antenna gain aren't published anywhere, so typical values per band fill in until you enter real ones, always labelled. Not modelled yet: clouds, scintillation, ionospheric effects, interference, satellite antenna patterns. Doppler is shown for a picked pass (first order, from the orbit) but isn't part of the budget.
 
 Margins are estimates. Don't use them for operational or safety decisions without independent checks.
 
