@@ -23,7 +23,7 @@ Pick from about 17,000 satellites (weather, Earth observation, CubeSats, amateur
 </p>
 
 ### Use real stations, or describe your own
-Over 600 active SatNOGS stations, 68 agency sites (ESA, NASA, NOAA, DLR, JAXA, ISRO, Canada, Russia, China…) and about 230 commercial ones (KSAT, SSC, AWS, Leaf Space, ATLAS, Viasat…), with their dishes and bands. Or save your own station and say exactly what it receives: whole bands or frequency ranges, each with its dish or antenna, LNA noise figure and line loss, or a measured G/T.
+Over 600 active SatNOGS stations, 82 agency sites (ESA, NASA, NOAA, DLR, JAXA, ISRO, Canada, Russia, China…) and about 230 commercial ones (KSAT, SSC, AWS, Leaf Space, ATLAS, Viasat…), with their dishes and bands. Or save your own station and say exactly what it receives: whole bands or frequency ranges, each with its dish or antenna, LNA noise figure and line loss, or a measured G/T.
 
 ### See the whole link budget
 Every term for a satellite and a station, now or at the next pass's peak: EIRP, path loss, gases, rain, pointing, G/T, C/N0, Eb/N0, required, margin. Each input is marked as **yours**, **listed** (published data), **assumed** (a typical value for the band) or **computed**, so you can see what's still a guess and replace it with real numbers.
